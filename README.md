@@ -120,7 +120,7 @@ infrastructure in another account or region.
 | `Jenkinsfile`                     | Tools                    | Maven `maven3.10.2`, JDK `java21` |
 | `config/env-dev.yaml`             | `env.DB_HOST`            | `enterprise-hr-portal-dev.c58yuau4wywi.ap-south-1.rds.amazonaws.com` |
 | `config/env-prod.yaml`            | `env.DB_HOST`            | `enterprise-hr-portal-prod.c58yuau4wywi.ap-south-1.rds.amazonaws.com` |
-| `environments/<env>/values.yaml`  | `serviceAccount.roleArn` | `arn:aws:iam::476079000065:role/enterprise-hr-portal-<env>-secrets-role` |
+| `environments/<env>/values.yaml`  | `serviceAccount.roleArn` | `arn:aws:iam::575062583283:role/enterprise-hr-portal-<env>-secrets-role` |
 | `environments/prod/values.yaml`   | `ingress.wafAclArn`      | empty; set it to Terraform output `waf_web_acl_arn` (changes each time prod is recreated) |
 | `environments/<env>/values.yaml`  | `ingress.certificateArn` | empty (HTTP only); set an ACM certificate ARN for HTTPS |
 

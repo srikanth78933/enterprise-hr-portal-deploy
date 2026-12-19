@@ -10,7 +10,7 @@ secrets:
 # IAM role (IRSA) allowed to read the prod secret
 # (infra repo: terraform output app_irsa_role_arn)
 serviceAccount:
-  roleArn: "arn:aws:iam::476079000065:role/enterprise-hr-portal-prod-secrets-role"
+  roleArn: "arn:aws:iam::575062583283:role/enterprise-hr-portal-prod-secrets-role"
 
 # Always at least 3 pods in prod; the HPA scales up to 6 under load
 autoscaling:

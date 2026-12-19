@@ -10,7 +10,7 @@ secrets:
 # IAM role (IRSA) allowed to read the dev secret
 # (infra repo: terraform output app_irsa_role_arn)
 serviceAccount:
-  roleArn: "arn:aws:iam::476079000065:role/enterprise-hr-portal-dev-secrets-role"
+  roleArn: "arn:aws:iam::575062583283:role/enterprise-hr-portal-dev-secrets-role"
 
 # Always 3 pods (spread over both AZs); the HPA can add one more under load
 autoscaling:
