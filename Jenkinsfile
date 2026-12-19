@@ -8,7 +8,7 @@ pipeline {
     }
 
     tools {
-        maven 'maven3.10.0'
+        maven 'maven3.10.2'
         jdk 'java21'
     }
 
@@ -20,7 +20,7 @@ pipeline {
         APP_VERSION   = "1.0.${env.BUILD_NUMBER}"
 
         // Nexus server (repository maven-releases)
-        NEXUS_URL     = 'http://3.110.219.202:8081'
+        NEXUS_URL     = 'http://13.126.91.103:8081'
 
         // Docker Hub image
         DOCKER_IMAGE  = 'devopstraining064/hr-portal'

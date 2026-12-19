@@ -114,10 +114,10 @@ infrastructure in another account or region.
 
 | File                              | Value                    | Current setting |
 |-----------------------------------|--------------------------|-----------------|
-| `Jenkinsfile`                     | `NEXUS_URL`              | `http://3.110.219.202:8081` (repository `maven-releases`) |
+| `Jenkinsfile`                     | `NEXUS_URL`              | `http://13.126.91.103:8081` (repository `maven-releases`) |
 | `Jenkinsfile`                     | `DOCKER_IMAGE`           | `devopstraining064/hr-portal` |
 | `Jenkinsfile`                     | `AWS_REGION`             | `ap-south-1` |
-| `Jenkinsfile`                     | Tools                    | Maven `maven3.9.16`, JDK `java21` |
+| `Jenkinsfile`                     | Tools                    | Maven `maven3.10.2`, JDK `java21` |
 | `config/env-dev.yaml`             | `env.DB_HOST`            | `enterprise-hr-portal-dev.c58yuau4wywi.ap-south-1.rds.amazonaws.com` |
 | `config/env-prod.yaml`            | `env.DB_HOST`            | `enterprise-hr-portal-prod.c58yuau4wywi.ap-south-1.rds.amazonaws.com` |
 | `environments/<env>/values.yaml`  | `serviceAccount.roleArn` | `arn:aws:iam::476079000065:role/enterprise-hr-portal-<env>-secrets-role` |
@@ -185,7 +185,7 @@ Install from **Manage Jenkins → Plugins**: *Pipeline*, *Git*, *SonarQube Scann
 | Tool  | Name (must match the Jenkinsfile) |
 |-------|-----------------------------------|
 | JDK   | `java21` (JAVA_HOME `/usr/lib/jvm/java-21-openjdk-amd64`) |
-| Maven | `maven3.9.16` (MAVEN_HOME `/opt/apache-maven-3.9.16`) |
+| Maven | `maven3.10.2` (MAVEN_HOME `/opt/apache-maven-3.10.2`) |
 
 If you name the tools differently, change the `tools { }` block in the `Jenkinsfile`; a mismatch fails
 the build at once with *Tool type "maven" does not have an install of …*.
@@ -205,7 +205,7 @@ the build at once with *Tool type "maven" does not have an install of …*.
 ### 5. SonarQube
 
 1. **Manage Jenkins → System → SonarQube servers → Add**:
-   name **`sonar`**, URL `http://13.233.201.68:9000`, token `sonarqube`.
+   name **`sonar`**, URL `http://65.1.92.194:9000`, token `sonarqube`.
 2. In SonarQube (as admin): **Administration → Configuration → Webhooks → Create**:
    URL `http://44.204.78.158:8080/sonarqube-webhook/`.
    The *Quality Gate* stage waits for this webhook; without it the stage times out after 5 minutes.
