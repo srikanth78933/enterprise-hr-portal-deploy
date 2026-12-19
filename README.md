@@ -197,7 +197,7 @@ the build at once with *Tool type "maven" does not have an install of …*.
 | ID                      | Kind                | Value |
 |-------------------------|---------------------|-------|
 | `nexus-credentials`     | Username/password   | Nexus user that can deploy to `maven-releases` |
-| `dockerhub-credentials` | Username/password   | Docker Hub username + access token |
+| `docker-hub-credentials` | Username/password   | Docker Hub username + access token |
 | `AWS_ACCESS_KEY_ID`     | Secret text         | Access key of the IAM user used for EKS |
 | `AWS_SECRET_ACCESS_KEY` | Secret text         | Secret key of the same IAM user |
 | `sonarqube`             | Secret text         | SonarQube user token (My Account → Security) |
